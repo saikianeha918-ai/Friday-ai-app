@@ -210,6 +210,22 @@ function speak(text){
  const utterance=new SpeechSynthesisUtterance(text);
  speechSynthesis.speak(utterance);
 }
+<button onclick="speakFriday()">Test Friday Voice</button>
+
+<script>
+function speakFriday() {
+  const msg = new SpeechSynthesisUtterance(
+    "Hello! I am Friday. I am ready to help you."
+  );
+
+  msg.lang = "en-US";
+  msg.rate = 1;
+  msg.pitch = 1;
+
+  speechSynthesis.speak(msg);
+}
+</script>
+
 </script>
 </body>
 </html>
